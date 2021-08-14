@@ -1,0 +1,4 @@
+- Live Chat
+- Servers
+- Channels within servers
+- Direct Messaging via private servers
