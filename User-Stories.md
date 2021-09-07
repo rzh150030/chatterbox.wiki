@@ -6,3 +6,6 @@
 ## Authorized user
 ### As a user I should be able to join a server to access its channels
 - Channels will contain the chatroom where messages can be seen and updated in real time
+
+### As a user I should be able to find channels and join them at will
+- Search bar will take input from user and display it a results page of matching servers
