@@ -13,6 +13,7 @@
 ### As a user I should be able to create my own servers and channels
 - Servers will always have at least one channel
 - Be able to edit server name
+- Should be able to delete own server
 
 ### As a user I should be able to leave servers
 
