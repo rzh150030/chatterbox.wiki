@@ -7,5 +7,16 @@
 ### As a user I should be able to join a server to access its channels
 - Channels will contain the chatroom where messages can be seen and updated in real time
 
-### As a user I should be able to find channels and join them at will
+### As a user I should be able to find servers and join them
 - Search bar will take input from user and display it a results page of matching servers
+
+### As a user I should be able to create my own servers and channels
+- Servers will always have at least one channel
+
+### As a user I should be able to leave servers
+
+### As a user I should be able to send message and see messages in real time
+
+### As a user I should be able to send private message through a private server
+- Private servers will only be between two users
+- Private servers can be deleted by either users
