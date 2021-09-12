@@ -22,3 +22,5 @@
 ### As a user I should be able to send private message through a private server
 - Private servers will only be between two users
 - Private servers can be deleted by either users
+
+### Bonus: As a user with no friends I should be able to send chat with a chatbot who will respond with random messages
